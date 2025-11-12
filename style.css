@@ -1,0 +1,155 @@
+body{
+    height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: #dfdbfc;
+    color: #312e37;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+:root{
+    --color-primary: #816ce0;
+    --color-muted: #b4b4b4;
+    --color-border: #a9a9a9;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 6px;
+    width: 90vw;
+    /* height: 500px; */
+    max-width: 800px;
+    box-shadow: 0 20px 54px rgb(126 48 255 / 12%);
+}
+.content{
+    padding: 32px;
+    width: 50%;
+}
+.hero{
+    width: 50%;
+    align-self: stretch;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: linear-gradient(45deg, #7386d8, #ac5df1);
+}
+
+.logo-wite {
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+}
+.logoF{
+    
+}
+.img0{
+    width: 45px;
+    background: linear-gradient(45deg, #7335f0, #33e0ec);
+    border-radius: 50%;
+    margin-top: 2rem;
+    gap: 8px;
+}
+.finger{
+    display: inline-flex;
+    align-items: center;
+    justify-items: center;
+    font-size: 30px;
+    text-align: center;
+
+}
+.content, .hero {
+    transition: 0.3s;
+}
+/* .finger{
+    display: flex;
+    align-items: flex-end;
+    
+
+
+} */
+.content > h2{
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+.content > h3 {
+    color: var(--color-muted);
+    margin-bottom: 40px;
+}
+
+input, button {
+    font-size: 16px;
+    font-family: inherit;
+    display: block;
+    padding: 0 15px;
+    border-radius: 6px;
+    height: 40px;
+}
+
+form > input {
+    width: 100%;
+    margin-bottom: 10px;
+    color: inherit;
+    border: 1px solid var(--color-border);
+    background: transparent;
+}
+form input:hover{
+    color: white;
+    background: rgb(45, 214, 45);
+    text-shadow: 2px 2px 2px black;
+}
+
+form > input::placeholder {
+    color: var(--color-muted);
+}
+
+form .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.content > form {
+    padding: 0;
+}
+
+form a {
+     color: var(--color-muted);
+     font-size: 14px;
+     white-space: nowrap;
+}
+
+form button {
+    color: #ffffff;
+    background: var(--color-primary);
+    border: 0;
+    padding: 0 48px;
+}
+form button:hover {
+    box-shadow: 5px 5px 5px #7335f0;
+    background: darkblue;
+    text-shadow: 3px 0 4px white;
+    font-size: 18px;
+}
+
+p {
+    font-size: 14px;
+    margin-top: 30px;
+    color: var(--color-muted);
+}
+
+p a {
+    color: var(--color-primary);
+    gap: 5px;
+}
